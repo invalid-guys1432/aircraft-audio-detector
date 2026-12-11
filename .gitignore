@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+/audio/
+/env_audio/
+/sample_meta.csv
+/environment_*.csv
+/retrained-models/
+*.wav
+*.mp3
